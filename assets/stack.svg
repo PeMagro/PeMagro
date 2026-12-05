@@ -32,7 +32,7 @@
       <rect x="132" y="189" width="136" height="34" rx="17"/>
     </g>
     <g fill="#67E8F9">
-      <text x="200" y="91">SQL</text><text x="200" y="151">Oracle Database</text><text x="200" y="211">BI Publisher</text>
+      <text x="200" y="91">SQL - PL/SQL</text><text x="200" y="151">Oracle Database</text><text x="200" y="211">BI Publisher</text>
     </g>
     <g fill="#C084FC" fill-opacity=".14" stroke="#C084FC" stroke-opacity=".45">
       <rect x="482" y="69" width="236" height="34" rx="17"/>
@@ -48,7 +48,7 @@
       <rect x="954" y="189" width="92" height="34" rx="17"/>
     </g>
     <g fill="#FCD34D">
-      <text x="1000" y="91">Claude Code</text><text x="1000" y="151">Supabase</text><text x="1000" y="211">Vercel</text>
+      <text x="1000" y="91">Claude Code</text><text x="1000" y="151">Desv. de Aplicativos</text><text x="1000" y="211">Desv. de Sites</text>
     </g>
   </g>
 </svg>
